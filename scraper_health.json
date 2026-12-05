@@ -4,19 +4,19 @@
       "alertado_streak": 0,
       "ultima_contagem": 0,
       "ultimo_nonzero": null,
-      "zero_streak": 92
+      "zero_streak": 93
     },
     "construbem": {
       "alertado_streak": 0,
       "ultima_contagem": 0,
       "ultimo_nonzero": "2026-11-20T14:40Z",
-      "zero_streak": 13
+      "zero_streak": 14
     },
     "danielgarcia": {
       "alertado_streak": 0,
       "ultima_contagem": 0,
       "ultimo_nonzero": "2026-10-16T10:29Z",
-      "zero_streak": 48
+      "zero_streak": 49
     },
     "francisco_freitas": {
       "alertado_streak": 0,
@@ -24,8 +24,8 @@
         "foto": {
           "alertado_streak": 0,
           "degradado_streak": 0,
-          "ref": 0.714,
-          "taxa": 0.714
+          "ref": 0.625,
+          "taxa": 0.625
         },
         "lance": {
           "alertado_streak": 0,
@@ -34,8 +34,8 @@
           "taxa": 1.0
         }
       },
-      "ultima_contagem": 28,
-      "ultimo_nonzero": "2026-12-04T06:35Z",
+      "ultima_contagem": 32,
+      "ultimo_nonzero": "2026-12-05T14:49Z",
       "zero_streak": 0
     },
     "grupo_lance": {
@@ -54,8 +54,8 @@
           "taxa": 1.0
         }
       },
-      "ultima_contagem": 7,
-      "ultimo_nonzero": "2026-12-04T06:35Z",
+      "ultima_contagem": 6,
+      "ultimo_nonzero": "2026-12-05T14:49Z",
       "zero_streak": 0
     },
     "leilo": {
@@ -76,7 +76,7 @@
       },
       "ultima_contagem": 0,
       "ultimo_nonzero": "2026-10-14T11:06Z",
-      "zero_streak": 50
+      "zero_streak": 51
     },
     "maria_fixer": {
       "alertado_streak": 0,
@@ -95,7 +95,7 @@
         }
       },
       "ultima_contagem": 1,
-      "ultimo_nonzero": "2026-12-04T06:35Z",
+      "ultimo_nonzero": "2026-12-05T14:49Z",
       "zero_streak": 0
     },
     "mega": {
@@ -114,8 +114,8 @@
           "taxa": 1.0
         }
       },
-      "ultima_contagem": 18,
-      "ultimo_nonzero": "2026-12-04T06:35Z",
+      "ultima_contagem": 17,
+      "ultimo_nonzero": "2026-12-05T14:49Z",
       "zero_streak": 0
     },
     "mgl": {
@@ -136,7 +136,7 @@
       },
       "ultima_contagem": 0,
       "ultimo_nonzero": "2026-12-03T06:07Z",
-      "zero_streak": 1
+      "zero_streak": 2
     },
     "mj": {
       "alertado_streak": 59,
@@ -156,7 +156,7 @@
       },
       "ultima_contagem": 0,
       "ultimo_nonzero": "2026-10-02T11:38Z",
-      "zero_streak": 62
+      "zero_streak": 63
     },
     "montenegro": {
       "alertado_streak": 0,
@@ -174,8 +174,8 @@
           "taxa": 1.0
         }
       },
-      "ultima_contagem": 63,
-      "ultimo_nonzero": "2026-12-04T06:35Z",
+      "ultima_contagem": 53,
+      "ultimo_nonzero": "2026-12-05T14:49Z",
       "zero_streak": 0
     },
     "pacto": {
@@ -196,13 +196,13 @@
       },
       "ultima_contagem": 0,
       "ultimo_nonzero": "2026-10-14T11:06Z",
-      "zero_streak": 50
+      "zero_streak": 51
     },
     "pereira": {
       "alertado_streak": 0,
       "ultima_contagem": 0,
       "ultimo_nonzero": null,
-      "zero_streak": 76
+      "zero_streak": 77
     },
     "receita_sle": {
       "alertado_streak": 0,
@@ -220,9 +220,9 @@
           "taxa": 1.0
         }
       },
-      "ultima_contagem": 291,
+      "ultima_contagem": 0,
       "ultimo_nonzero": "2026-12-04T06:35Z",
-      "zero_streak": 0
+      "zero_streak": 1
     },
     "spy_leiloes": {
       "alertado_streak": 17,
@@ -242,8 +242,8 @@
       },
       "ultima_contagem": 0,
       "ultimo_nonzero": "2026-11-05T13:46Z",
-      "zero_streak": 28
+      "zero_streak": 29
     }
   },
-  "ultimo_run": "2026-12-04T06:35Z"
+  "ultimo_run": "2026-12-05T14:49Z"
 }
