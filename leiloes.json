@@ -4,162 +4,6 @@
     "categoria": "imoveis",
     "icone": "🏠",
     "marca": "Imóvel",
-    "modelo": "Terreno 6.600 m² (Lts. 01 ao 18 - Qd. 11) - Tiririca - Pacajus - CE",
-    "ano": 0,
-    "cidade": "Pacajus/CE",
-    "lance_atual": 377800.0,
-    "fipe_valor": 0,
-    "fipe_str": "Sem referência",
-    "classificacao": "Sem referência",
-    "foto": "https://cdn1.megaleiloes.com.br/batches/132241/41a7f655afeb5c6fe1265a69f085753d_320x240.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.megaleiloes.com.br/imoveis/terrenos-e-lotes/ce/pacajus/terreno-6600-m2-lts-01-ao-18-qd-11-tiririca-pacajus-ce-x132241",
-    "data_leilao": "2026-12-16T12:00",
-    "scraped_at": "2026-12-16T01:39"
-  },
-  {
-    "fonte": "mega",
-    "categoria": "imoveis",
-    "icone": "🏠",
-    "marca": "Imóvel",
-    "modelo": "Casa 51 m² - Furna da Onça - Maracanaú - CE",
-    "ano": 0,
-    "cidade": "Maracanau/CE",
-    "lance_atual": 58900.0,
-    "fipe_valor": 0,
-    "fipe_str": "Sem referência",
-    "classificacao": "Sem referência",
-    "foto": "https://cdn1.megaleiloes.com.br/batches/132251/aadad911667d70699978f933973c7550_320x240.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.megaleiloes.com.br/imoveis/casas/ce/maracanau/casa-51-m2-furna-da-onca-maracanau-ce-x132251",
-    "data_leilao": "2026-12-16T12:00",
-    "scraped_at": "2026-12-16T01:39"
-  },
-  {
-    "fonte": "mega",
-    "categoria": "imoveis",
-    "icone": "🏠",
-    "marca": "Imóvel",
-    "modelo": "Casa 90 m² - Aeroporto - Juazeiro do Norte - CE",
-    "ano": 0,
-    "cidade": "Juazeiro Do Norte/CE",
-    "lance_atual": 151200.0,
-    "fipe_valor": 0,
-    "fipe_str": "Sem referência",
-    "classificacao": "Sem referência",
-    "foto": "https://cdn1.megaleiloes.com.br/batches/132264/f7cdb68f983eacd1c94ce262af165946_320x240.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.megaleiloes.com.br/imoveis/casas/ce/juazeiro-do-norte/casa-90-m2-aeroporto-juazeiro-do-norte-ce-x132264",
-    "data_leilao": "2026-12-16T12:00",
-    "scraped_at": "2026-12-16T01:39"
-  },
-  {
-    "fonte": "mega",
-    "categoria": "imoveis",
-    "icone": "🏠",
-    "marca": "Imóvel",
-    "modelo": "Casa 99 m² - Mirante de Serra - Maranguape - CE",
-    "ano": 0,
-    "cidade": "Maranguape/CE",
-    "lance_atual": 137600.0,
-    "fipe_valor": 0,
-    "fipe_str": "Sem referência",
-    "classificacao": "Sem referência",
-    "foto": "https://cdn1.megaleiloes.com.br/batches/132269/112719b197a81a687823da315f226185_320x240.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.megaleiloes.com.br/imoveis/casas/ce/maranguape/casa-99-m2-mirante-de-serra-maranguape-ce-x132269",
-    "data_leilao": "2026-12-16T12:00",
-    "scraped_at": "2026-12-16T01:39"
-  },
-  {
-    "fonte": "mega",
-    "categoria": "imoveis",
-    "icone": "🏠",
-    "marca": "Imóvel",
-    "modelo": "Casa 77 m² - Planalto Piracicaba - Santa Quitéria - CE",
-    "ano": 0,
-    "cidade": "Santa Quiteria/CE",
-    "lance_atual": 69600.0,
-    "fipe_valor": 0,
-    "fipe_str": "Sem referência",
-    "classificacao": "Sem referência",
-    "foto": "https://cdn1.megaleiloes.com.br/batches/132339/f8a57fd5c5e7185a2091e5c49a1039ef_320x240.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.megaleiloes.com.br/imoveis/casas/ce/santa-quiteria/casa-77-m2-planalto-piracicaba-santa-quiteria-ce-x132339",
-    "data_leilao": "2026-12-16T12:00",
-    "scraped_at": "2026-12-16T01:39"
-  },
-  {
-    "fonte": "mega",
-    "categoria": "imoveis",
-    "icone": "🏠",
-    "marca": "Imóvel",
-    "modelo": "Casa 79 m² - Planalto Piracicaba - Santa Quitéria - CE",
-    "ano": 0,
-    "cidade": "Santa Quiteria/CE",
-    "lance_atual": 106400.0,
-    "fipe_valor": 0,
-    "fipe_str": "Sem referência",
-    "classificacao": "Sem referência",
-    "foto": "https://cdn1.megaleiloes.com.br/batches/132351/867fe8027284acda02be99f050b59b63_320x240.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.megaleiloes.com.br/imoveis/casas/ce/santa-quiteria/casa-79-m2-planalto-piracicaba-santa-quiteria-ce-x132351",
-    "data_leilao": "2026-12-16T12:00",
-    "scraped_at": "2026-12-16T01:39"
-  },
-  {
-    "fonte": "mega",
-    "categoria": "imoveis",
-    "icone": "🏠",
-    "marca": "Imóvel",
     "modelo": "Sala Comercial 25 m² (Unid. 803 do Edifício General Tibúrcio) - Centro - Fortaleza - CE",
     "ano": 0,
     "cidade": "Fortaleza/CE",
@@ -179,7 +23,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/imoveis-comerciais/ce/fortaleza/sala-comercial-25-m2-unid-803-do-edificio-general-tiburcio-centro-fortaleza-ce-x131969",
     "data_leilao": "2026-12-16T15:00",
-    "scraped_at": "2026-12-16T01:39"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "mega",
@@ -205,7 +49,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/imoveis-comerciais/ce/fortaleza/sala-comercial-23-m2-unid-1212-centro-fortaleza-ce-x131999",
     "data_leilao": "2026-12-16T15:00",
-    "scraped_at": "2026-12-16T01:39"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "mega",
@@ -231,7 +75,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/casas/ce/itatira/casa-155-m2-mourao-itatira-ce-x132053",
     "data_leilao": "2026-12-16T15:00",
-    "scraped_at": "2026-12-16T01:39"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "mega",
@@ -257,7 +101,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/imoveis-rurais/ce/aquiraz/imovel-rural-com-area-de-25-ha-lagoa-do-junco-aquiraz-ce-x131874",
     "data_leilao": "2026-12-21T15:00",
-    "scraped_at": "2026-12-16T01:39"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "mega",
@@ -283,7 +127,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/apartamentos/ce/fortaleza/apartamento-100-m2-prox-a-praia-do-futuro-manuel-dias-branco-fortaleza-ce-x132163",
     "data_leilao": "2026-12-14T15:00",
-    "scraped_at": "2026-12-16T01:39"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "mega",
@@ -309,7 +153,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/imoveis-rurais/ce/beberibe/area-com-82002-m2-aprox-ponta-dagua-beberibe-ce-x132096",
     "data_leilao": "2026-12-21T15:30",
-    "scraped_at": "2026-12-16T01:39"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "mega",
@@ -335,7 +179,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/imoveis-rurais/ce/beberibe/area-com-65377-m2-aprox-ponta-dagua-beberibe-ce-x132097",
     "data_leilao": "2026-12-21T15:30",
-    "scraped_at": "2026-12-16T01:39"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "mega",
@@ -361,7 +205,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/imoveis-rurais/ce/beberibe/casa-e-02-areas-com-180065-m2-de-area-total-aprox-frente-a-lagoa-do-uruau-ponta-dagua-beberibe-ce-x132093",
     "data_leilao": "2026-12-21T15:30",
-    "scraped_at": "2026-12-16T01:39"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "mega",
@@ -387,7 +231,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/casas/ce/beberibe/casa-em-area-de-32686-m2-aprox-frente-a-lagoa-do-uruau-sitio-samambaia-ii-beberibe-ce-x132095",
     "data_leilao": "2026-12-21T15:30",
-    "scraped_at": "2026-12-16T01:39"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "mega",
@@ -413,7 +257,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/casas/ce/sobral/casa-128-m2-sobral-ce-rua-professor-iweltman-mendes-1197-antonio-carlos-belchior-x132489",
     "data_leilao": "2026-12-22T14:02",
-    "scraped_at": "2026-12-16T01:39"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "mega",
@@ -439,7 +283,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/casas/ce/fortaleza/casa-87-m2-mondubim-fortaleza-ce-x131543",
     "data_leilao": "2027-01-11T10:01",
-    "scraped_at": "2026-12-16T01:39"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "mega",
@@ -465,553 +309,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/imoveis-comerciais/ce/guaraciaba-do-norte/imovel-comercial-e-residencial-233-m2-area-construida-bela-vista-guaraciaba-do-norte-ce-x132416",
     "data_leilao": "2027-01-13T10:01",
-    "scraped_at": "2026-12-16T01:39"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "carros",
-    "icone": "🚗",
-    "marca": "Vw",
-    "modelo": "Gol 1.0 Giv,",
-    "ano": 2012,
-    "cidade": "Redenção/CE",
-    "lance_atual": 900.0,
-    "fipe_valor": 6219.0,
-    "fipe_str": "R$ 6.219,00",
-    "classificacao": "✅ ÓTIMO",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/478c8dc3-6117-42aa-a8e8-c29f28af8964.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "OTIMA",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-redencao-ce/231385/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:40"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "carros",
-    "icone": "🚗",
-    "marca": "Vw",
-    "modelo": "Gol 1.0 Giv,",
-    "ano": 2012,
-    "cidade": "Redenção/CE",
-    "lance_atual": 900.0,
-    "fipe_valor": 6219.0,
-    "fipe_str": "R$ 6.219,00",
-    "classificacao": "✅ ÓTIMO",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/4e5acbfc-f2ee-4b5a-a87e-b3e8c237fedf.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "OTIMA",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-redencao-ce/231387/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:40"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "carros",
-    "icone": "🚗",
-    "marca": "Toyota",
-    "modelo": "Etios Hb Xs 15,",
-    "ano": 2015,
-    "cidade": "Redenção/CE",
-    "lance_atual": 900.0,
-    "fipe_valor": 43368.0,
-    "fipe_str": "R$ 43.368,00",
-    "classificacao": "✅ ÓTIMO",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/1010ec4d-8b29-4078-844e-49330b8fb544.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "OTIMA",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-redencao-ce/231388/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:40"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "carros",
-    "icone": "🚗",
-    "marca": "Toyota",
-    "modelo": "Etios Hb Xs 15,",
-    "ano": 2015,
-    "cidade": "Redenção/CE",
-    "lance_atual": 900.0,
-    "fipe_valor": 43368.0,
-    "fipe_str": "R$ 43.368,00",
-    "classificacao": "✅ ÓTIMO",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/ad107303-cd38-4cea-9f08-43898ac927e5.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "OTIMA",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-redencao-ce/231389/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:41"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "carros",
-    "icone": "🚗",
-    "marca": "Renault",
-    "modelo": "Sandero Exp 16,",
-    "ano": 2012,
-    "cidade": "Redenção/CE",
-    "lance_atual": 900.0,
-    "fipe_valor": 32628.0,
-    "fipe_str": "R$ 32.628,00",
-    "classificacao": "✅ ÓTIMO",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/1a31b774-84f7-4517-ba79-f53986c66eb0.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "OTIMA",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-redencao-ce/231390/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:41"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "carros",
-    "icone": "🚗",
-    "marca": "Renault",
-    "modelo": "Kwid Zen 10Mt,",
-    "ano": 2019,
-    "cidade": "Redenção/CE",
-    "lance_atual": 5000.0,
-    "fipe_valor": 37352.0,
-    "fipe_str": "R$ 37.352,00",
-    "classificacao": "✅ ÓTIMO",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/02ac6417-6deb-4843-8a4e-8bb8d3bac2bd.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "OTIMA",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-redencao-ce/231391/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:42"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "carros",
-    "icone": "🚗",
-    "marca": "Renault",
-    "modelo": "Kwid Zen 10 Mt,",
-    "ano": 2019,
-    "cidade": "Redenção/CE",
-    "lance_atual": 3000.0,
-    "fipe_valor": 37352.0,
-    "fipe_str": "R$ 37.352,00",
-    "classificacao": "✅ ÓTIMO",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/c99caa46-2ec3-4bc2-ae7c-ccdfc410bf41.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "OTIMA",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-redencao-ce/231392/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:42"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "carros",
-    "icone": "🚗",
-    "marca": "Fiat",
-    "modelo": "Siena El 1.4 Flex,",
-    "ano": 2014,
-    "cidade": "Redenção/CE",
-    "lance_atual": 900.0,
-    "fipe_valor": 33048.0,
-    "fipe_str": "R$ 33.048,00",
-    "classificacao": "✅ ÓTIMO",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/3bbe5db0-9d51-4d0a-9657-abb1fb668ace.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "OTIMA",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-redencao-ce/231393/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:42"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "caminhoes",
-    "icone": "🚛",
-    "marca": "Fiat/Ducato",
-    "modelo": "Tecform Tp,",
-    "ano": 2014,
-    "cidade": "Redenção/CE",
-    "lance_atual": 7000.0,
-    "fipe_valor": 0,
-    "fipe_str": "Sem referência",
-    "classificacao": "Sem referência",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/2a257cd7-a44e-437d-9e33-c44dc2174d0f.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-redencao-ce/231394/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:43"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "caminhoes",
-    "icone": "🚛",
-    "marca": "Caminhonete",
-    "modelo": "Fiat/Ducato 15,",
-    "ano": 2002,
-    "cidade": "Juazeiro do Norte/CE",
-    "lance_atual": 7000.0,
-    "fipe_valor": 0,
-    "fipe_str": "Sem referência",
-    "classificacao": "Sem referência",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/eafa8190-64f1-4615-82d3-a3211b11bc2e.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-juazeiro-do-norte-ce/231468/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:43"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "motos",
-    "icone": "🏍️",
-    "marca": "Motocicleta",
-    "modelo": "Yamaha/Xtz150 Crosser E,",
-    "ano": 2017,
-    "cidade": "Juazeiro do Norte/CE",
-    "lance_atual": 1000.0,
-    "fipe_valor": 0,
-    "fipe_str": "Marca não encontrada",
-    "classificacao": "Sem referência",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/2c2f35a1-0f4a-4701-bdc7-1e7d60b50f37.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-juazeiro-do-norte-ce/231469/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:44"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "motos",
-    "icone": "🏍️",
-    "marca": "Motocicleta",
-    "modelo": "Yamaha/Lander Xtz250,",
-    "ano": 2014,
-    "cidade": "Juazeiro do Norte/CE",
-    "lance_atual": 1000.0,
-    "fipe_valor": 0,
-    "fipe_str": "Marca não encontrada",
-    "classificacao": "Sem referência",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/5c8c0978-0147-4c52-9417-a0514fdf33fd.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-juazeiro-do-norte-ce/231470/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:44"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "motos",
-    "icone": "🏍️",
-    "marca": "Motociclo",
-    "modelo": "Yamaha/Lander Xtz250,",
-    "ano": 2014,
-    "cidade": "Juazeiro do Norte/CE",
-    "lance_atual": 1000.0,
-    "fipe_valor": 0,
-    "fipe_str": "Marca não encontrada",
-    "classificacao": "Sem referência",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/037e9b66-48fc-4ce2-86ef-73ab1f819562.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-juazeiro-do-norte-ce/231471/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:44"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "motos",
-    "icone": "🏍️",
-    "marca": "Motocicleta",
-    "modelo": "Yamaha/Lander Xtz250,",
-    "ano": 2010,
-    "cidade": "Juazeiro do Norte/CE",
-    "lance_atual": 1000.0,
-    "fipe_valor": 0,
-    "fipe_str": "Marca não encontrada",
-    "classificacao": "Sem referência",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/9e9de0ef-4958-41f5-8842-508470018dc4.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-juazeiro-do-norte-ce/231472/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:45"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "motos",
-    "icone": "🏍️",
-    "marca": "Motociclo",
-    "modelo": "Honda/Cg 125 Fan,",
-    "ano": 2006,
-    "cidade": "Juazeiro do Norte/CE",
-    "lance_atual": 1000.0,
-    "fipe_valor": 0,
-    "fipe_str": "Marca não encontrada",
-    "classificacao": "Sem referência",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/393e1f89-6f19-4499-8a03-d72f7d607a0e.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-juazeiro-do-norte-ce/231473/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:45"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "motos",
-    "icone": "🏍️",
-    "marca": "Motocicleta",
-    "modelo": "Honda/Cg 125 Fan,",
-    "ano": 2007,
-    "cidade": "Juazeiro do Norte/CE",
-    "lance_atual": 1000.0,
-    "fipe_valor": 0,
-    "fipe_str": "Marca não encontrada",
-    "classificacao": "Sem referência",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/1239a36c-d225-45f8-ad0c-2deb7a27b117.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-juazeiro-do-norte-ce/231475/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:45"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "motos",
-    "icone": "🏍️",
-    "marca": "Motocicleta",
-    "modelo": "Honda/Nxr150 Bros Esd,",
-    "ano": 2014,
-    "cidade": "Juazeiro do Norte/CE",
-    "lance_atual": 1000.0,
-    "fipe_valor": 0,
-    "fipe_str": "Marca não encontrada",
-    "classificacao": "Sem referência",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/50e55583-e5d9-4cf1-a3e5-a5a562a9b2a9.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-juazeiro-do-norte-ce/231476/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:46"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "motos",
-    "icone": "🏍️",
-    "marca": "Motocicleta",
-    "modelo": "Honda/Nxr150 Bros Esd,",
-    "ano": 2014,
-    "cidade": "Juazeiro do Norte/CE",
-    "lance_atual": 1000.0,
-    "fipe_valor": 0,
-    "fipe_str": "Marca não encontrada",
-    "classificacao": "Sem referência",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/e9f6fac1-794c-4ba3-9dea-6ae7ed6ce359.jpg",
-    "km": "",
-    "descricao": "",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-juazeiro-do-norte-ce/231477/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:46"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "motos",
-    "icone": "🏍️",
-    "marca": "Motocicleta",
-    "modelo": "Honda/Nxr150 Bros Esd",
-    "ano": 2014,
-    "cidade": "Juazeiro do Norte/CE",
-    "lance_atual": 1000.0,
-    "fipe_valor": 0,
-    "fipe_str": "Marca não encontrada",
-    "classificacao": "Sem referência",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/84c4b95d-7abd-4a83-b806-1c201b8ab87b.jpg",
-    "km": "",
-    "descricao": "MARCA/MODELO: Motocicleta Honda/Nxr150 Bros Esd ANO/MODELO: 2014/2014 COR: BRANCA COMBUSTÍVEL: FLEX OBS.: No estado e condições que se encontra. Ônus Situação documental: Consulta referente ao licenciamento ficará a cargo do arrematante. Obs.: Veículo não possui CRV/CRLV. Ficará a cargo do arrematante toda e qualquer providência necessária, incluindo todos os custos para regularização e segunda via de documentos. Conforme previsto em edital, a verificação, atualização e regularização dos débitos serão de total responsabilidade do arrematante. As informações apresentadas são meramente ilustrativas e podem sofrer alterações. O interessado poderá solicitar o edital completo pelos canais oficiai",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/prefeitura-municipal-de-juazeiro-do-norte-ce/231478/",
-    "data_leilao": "2026-12-15T09:30",
-    "scraped_at": "2026-12-16T01:46"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "imoveis",
-    "icone": "🏠",
-    "marca": "Imóvel",
-    "modelo": "PACATUBA/CE - Lote de Equinos Equino fêmea, Equino macho e Potra",
-    "ano": 0,
-    "cidade": "Pacatuba/CE",
-    "lance_atual": 500.0,
-    "fipe_valor": 500.0,
-    "fipe_str": "R$ 500 (avaliação)",
-    "classificacao": "❌ RUIM",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/dd5b217d-d7c7-41ce-bb47-e35aaf715cb2.jpg",
-    "km": "",
-    "descricao": "Equino fêmea, porte médio, descrito em boas condições de saúde; lazer ou trabalho rural. Pariu uma potra. Equino fêmea com uma lesão na pata dianteira esquerda, porte médio. Apresenta fácil manejo e temperamento dócil.Potra, apresenta fácil manejo e temperamento dócil.Equino macho, porte médio, descrito em boas condições de saúde; lazer ou trabalho rural. Equino fêmea com uma lesão na pata dianteira esquerda, porte médio. Apresenta fácil manejo e temperamento dócil.",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "REGULAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/cogerh-fortaleza-ce/231337/",
-    "data_leilao": "",
-    "scraped_at": "2026-12-16T01:47"
-  },
-  {
-    "fonte": "mgl",
-    "categoria": "carros",
-    "icone": "🚗",
-    "marca": "Ford",
-    "modelo": "F400 G",
-    "ano": 2005,
-    "cidade": "Morada Nova/CE",
-    "lance_atual": 15000.0,
-    "fipe_valor": 0,
-    "fipe_str": "Modelo não encontrado",
-    "classificacao": "Sem referência",
-    "foto": "https://www.mgl.com.br/imagens-complete/605x487/314e03e1-5625-42f0-a304-b22b00fb886f.jpg",
-    "km": "",
-    "descricao": "MARCA/MODELO: Ford F400 G ANO/MODELO: 2005/2005 COR: BRANCA COMBUSTÍVEL: DIESEL OBS.: No estado e condições que se encontra. Ônus Motor avariado e faltando peças, sem painel interno, carroceria avariada, pneus desgastados, e sem estepe. VEICULO COM CATEGOARIA PARTICULAR. Conforme previsto em edital, a verificação, atualização e regularização dos débitos serão de total responsabilidade do arrematante. As informações apresentadas são meramente ilustrativas e podem sofrer alterações. O interessado poderá solicitar o edital completo pelos canais oficiais, a fim de acessar todas as informações detalhadas dos bens, bem como realizar a consulta atualizada de eventuais débitos junto aos órgãos compe",
-    "estado": "NAO_INFORMADO",
-    "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
-    "uso_sugerido": "verificar presencialmente",
-    "positivos": [],
-    "negativos": [],
-    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
-    "url": "https://www.mgl.com.br/lote/cogerh-fortaleza-ce/231342/",
-    "data_leilao": "",
-    "scraped_at": "2026-12-16T01:47"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "montenegro",
@@ -1021,7 +319,7 @@
     "modelo": "Cg 150 Titan Ks",
     "ano": 2008,
     "cidade": "Fortaleza/CE",
-    "lance_atual": 200.0,
+    "lance_atual": 1400.0,
     "fipe_valor": 8586.0,
     "fipe_str": "R$ 8.586,00",
     "classificacao": "✅ ÓTIMO",
@@ -1037,7 +335,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2739/lotes/105422",
     "data_leilao": "2026-12-16T09:00",
-    "scraped_at": "2026-12-16T01:47"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "montenegro",
@@ -1047,7 +345,7 @@
     "modelo": "Cg 125 Fan Ks",
     "ano": 2010,
     "cidade": "Fortaleza/CE",
-    "lance_atual": 300.0,
+    "lance_atual": 1300.0,
     "fipe_valor": 8050.0,
     "fipe_str": "R$ 8.050,00",
     "classificacao": "✅ ÓTIMO",
@@ -1063,7 +361,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2739/lotes/105423",
     "data_leilao": "2026-12-16T09:00",
-    "scraped_at": "2026-12-16T01:47"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "montenegro",
@@ -1073,7 +371,7 @@
     "modelo": "Cg 125 Titan",
     "ano": 2000,
     "cidade": "Fortaleza/CE",
-    "lance_atual": 100.0,
+    "lance_atual": 400.0,
     "fipe_valor": 7056.0,
     "fipe_str": "R$ 7.056,00",
     "classificacao": "✅ ÓTIMO",
@@ -1089,7 +387,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2739/lotes/105424",
     "data_leilao": "2026-12-16T09:00",
-    "scraped_at": "2026-12-16T01:47"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "montenegro",
@@ -1099,7 +397,7 @@
     "modelo": "Pop100",
     "ano": 2008,
     "cidade": "Fortaleza/CE",
-    "lance_atual": 200.0,
+    "lance_atual": 1500.0,
     "fipe_valor": 0,
     "fipe_str": "Modelo não encontrado",
     "classificacao": "Sem referência",
@@ -1115,7 +413,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2739/lotes/105425",
     "data_leilao": "2026-12-16T09:00",
-    "scraped_at": "2026-12-16T01:47"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "montenegro",
@@ -1125,23 +423,23 @@
     "modelo": "Factor Ybr125 E",
     "ano": 2009,
     "cidade": "Fortaleza/CE",
-    "lance_atual": 200.0,
-    "fipe_valor": 0,
-    "fipe_str": "FIPE indisponível",
-    "classificacao": "Sem referência",
+    "lance_atual": 1000.0,
+    "fipe_valor": 6450.0,
+    "fipe_str": "R$ 6.450,00",
+    "classificacao": "✅ ÓTIMO",
     "foto": "https://montenegroleiloes.com.br/midia/3acc764b-5de1-43e9-a4e9-e0f7078f197a?largura=600&altura=413&alinhamento=center&marca_dagua=1&formato=webp",
     "km": "",
     "descricao": "YAMAHA/FACTOR YBR125 E - 2008/2009 - (SUCATA) - HYL4737 - 9C6KE121090003887 - MOTOR: E3C9E-004061 -",
     "estado": "NAO_INFORMADO",
     "estado_selo": "⚪ Não informado",
-    "oportunidade": "INSPECIONAR",
+    "oportunidade": "OTIMA",
     "uso_sugerido": "verificar presencialmente",
     "positivos": [],
     "negativos": [],
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2739/lotes/105426",
     "data_leilao": "2026-12-16T09:00",
-    "scraped_at": "2026-12-16T01:47"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "montenegro",
@@ -1151,7 +449,7 @@
     "modelo": "Cg 125 Titan Ks",
     "ano": 2001,
     "cidade": "Fortaleza/CE",
-    "lance_atual": 100.0,
+    "lance_atual": 700.0,
     "fipe_valor": 7056.0,
     "fipe_str": "R$ 7.056,00",
     "classificacao": "✅ ÓTIMO",
@@ -1167,7 +465,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2739/lotes/105427",
     "data_leilao": "2026-12-16T09:00",
-    "scraped_at": "2026-12-16T01:47"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "montenegro",
@@ -1177,7 +475,7 @@
     "modelo": "Cg 125 Today",
     "ano": 1989,
     "cidade": "Fortaleza/CE",
-    "lance_atual": 100.0,
+    "lance_atual": 300.0,
     "fipe_valor": 4423.0,
     "fipe_str": "R$ 4.423,00",
     "classificacao": "✅ ÓTIMO",
@@ -1193,7 +491,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2739/lotes/105428",
     "data_leilao": "2026-12-16T09:00",
-    "scraped_at": "2026-12-16T01:47"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "montenegro",
@@ -1203,7 +501,7 @@
     "modelo": "Cg 150 Titan Ks",
     "ano": 2006,
     "cidade": "Fortaleza/CE",
-    "lance_atual": 300.0,
+    "lance_atual": 1500.0,
     "fipe_valor": 8171.0,
     "fipe_str": "R$ 8.171,00",
     "classificacao": "✅ ÓTIMO",
@@ -1219,7 +517,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2739/lotes/105429",
     "data_leilao": "2026-12-16T09:00",
-    "scraped_at": "2026-12-16T01:47"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "montenegro",
@@ -1229,7 +527,7 @@
     "modelo": "C100 Biz",
     "ano": 2005,
     "cidade": "Fortaleza/CE",
-    "lance_atual": 200.0,
+    "lance_atual": 800.0,
     "fipe_valor": 7354.0,
     "fipe_str": "R$ 7.354,00",
     "classificacao": "✅ ÓTIMO",
@@ -1245,7 +543,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2739/lotes/105430",
     "data_leilao": "2026-12-16T09:00",
-    "scraped_at": "2026-12-16T01:47"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "montenegro",
@@ -1255,7 +553,7 @@
     "modelo": "Biz 125 Es",
     "ano": 2009,
     "cidade": "Fortaleza/CE",
-    "lance_atual": 200.0,
+    "lance_atual": 1300.0,
     "fipe_valor": 8426.0,
     "fipe_str": "R$ 8.426,00",
     "classificacao": "✅ ÓTIMO",
@@ -1271,7 +569,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2739/lotes/105431",
     "data_leilao": "2026-12-16T09:00",
-    "scraped_at": "2026-12-16T01:47"
+    "scraped_at": "2026-12-16T16:22"
   },
   {
     "fonte": "montenegro",
@@ -1281,7 +579,7 @@
     "modelo": "Cg 125 Fan",
     "ano": 2006,
     "cidade": "Fortaleza/CE",
-    "lance_atual": 200.0,
+    "lance_atual": 1100.0,
     "fipe_valor": 9767.0,
     "fipe_str": "R$ 9.767,00",
     "classificacao": "✅ ÓTIMO",
@@ -1297,7 +595,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2739/lotes/105432",
     "data_leilao": "2026-12-16T09:00",
-    "scraped_at": "2026-12-16T01:47"
+    "scraped_at": "2026-12-16T16:23"
   },
   {
     "fonte": "montenegro",
@@ -1307,7 +605,7 @@
     "modelo": "Cbx 250 Twister",
     "ano": 2003,
     "cidade": "Fortaleza/CE",
-    "lance_atual": 300.0,
+    "lance_atual": 800.0,
     "fipe_valor": 7748.0,
     "fipe_str": "R$ 7.748,00",
     "classificacao": "✅ ÓTIMO",
@@ -1323,7 +621,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2739/lotes/105433",
     "data_leilao": "2026-12-16T09:00",
-    "scraped_at": "2026-12-16T01:47"
+    "scraped_at": "2026-12-16T16:23"
   },
   {
     "fonte": "montenegro",
@@ -1349,7 +647,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2707/lotes/104106",
     "data_leilao": "2027-01-19T10:00",
-    "scraped_at": "2026-12-16T01:47"
+    "scraped_at": "2026-12-16T16:23"
   },
   {
     "fonte": "montenegro",
@@ -1375,7 +673,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2707/lotes/104387",
     "data_leilao": "2027-01-19T10:00",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:23"
   },
   {
     "fonte": "montenegro",
@@ -1385,7 +683,7 @@
     "modelo": "Adv 150",
     "ano": 2023,
     "cidade": "Fortaleza/CE",
-    "lance_atual": 10250.0,
+    "lance_atual": 10750.0,
     "fipe_valor": 47023.0,
     "fipe_str": "R$ 47.023,00",
     "classificacao": "✅ ÓTIMO",
@@ -1401,7 +699,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2707/lotes/104659",
     "data_leilao": "2027-01-19T10:00",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:23"
   },
   {
     "fonte": "montenegro",
@@ -1427,7 +725,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2722/lotes/104404",
     "data_leilao": "2027-01-19T10:00",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:23"
   },
   {
     "fonte": "montenegro",
@@ -1453,7 +751,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2732/lotes/104596",
     "data_leilao": "2027-02-16T10:00",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:23"
   },
   {
     "fonte": "montenegro",
@@ -1479,7 +777,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2732/lotes/105771",
     "data_leilao": "2027-02-16T10:00",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:23"
   },
   {
     "fonte": "francisco_freitas",
@@ -1505,7 +803,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103827/lote/232245",
     "data_leilao": "2027-01-04T16:30",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:23"
   },
   {
     "fonte": "francisco_freitas",
@@ -1531,7 +829,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103883/lote/232346",
     "data_leilao": "2027-01-04T16:30",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:23"
   },
   {
     "fonte": "francisco_freitas",
@@ -1557,7 +855,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104029/lote/234535",
     "data_leilao": "2027-01-06T16:30",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1583,7 +881,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104086/lote/235212",
     "data_leilao": "2027-01-07T16:30",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1609,7 +907,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104142/lote/235418",
     "data_leilao": "2027-01-08T16:30",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1635,7 +933,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104143/lote/235419",
     "data_leilao": "2027-01-08T16:30",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1661,7 +959,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104235/lote/235571",
     "data_leilao": "2027-01-08T16:30",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1687,7 +985,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104236/lote/235573",
     "data_leilao": "2027-01-08T16:30",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1713,7 +1011,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104241/lote/235583",
     "data_leilao": "2027-01-08T16:30",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1739,7 +1037,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104348/lote/235769",
     "data_leilao": "2027-01-08T16:30",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1765,7 +1063,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/102302/lote/227752",
     "data_leilao": "2027-01-20T16:30",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1791,7 +1089,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103022/lote/229343",
     "data_leilao": "2027-01-29T10:00",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1817,7 +1115,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104187/lote/235501",
     "data_leilao": "2027-02-02T09:03",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1843,7 +1141,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104187/lote/235502",
     "data_leilao": "2027-02-02T09:03",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1869,7 +1167,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104187/lote/235503",
     "data_leilao": "2027-02-02T09:03",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1895,7 +1193,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104187/lote/235504",
     "data_leilao": "2027-02-02T09:03",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1921,7 +1219,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103190/lote/230064",
     "data_leilao": "2027-02-05T16:00",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1947,7 +1245,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104044/lote/234559",
     "data_leilao": "2027-02-11T15:30",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1973,7 +1271,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104242/lote/235589",
     "data_leilao": "2027-02-11T15:30",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -1999,7 +1297,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104245/lote/235594",
     "data_leilao": "2027-02-11T15:30",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -2025,7 +1323,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104366/lote/235819",
     "data_leilao": "2027-02-11T15:30",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -2051,7 +1349,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103904/lote/235619",
     "data_leilao": "2027-02-11T16:00",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -2077,7 +1375,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103904/lote/234118",
     "data_leilao": "2027-02-11T16:00",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -2103,7 +1401,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103904/lote/235875",
     "data_leilao": "2027-02-11T16:00",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -2129,7 +1427,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103904/lote/234110",
     "data_leilao": "2027-02-11T16:00",
-    "scraped_at": "2026-12-16T01:48"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -2155,7 +1453,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104258/lote/235626",
     "data_leilao": "2027-02-15T15:30",
-    "scraped_at": "2026-12-16T01:49"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "francisco_freitas",
@@ -2181,7 +1479,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104294/lote/235687",
     "data_leilao": "2027-02-15T15:30",
-    "scraped_at": "2026-12-16T01:49"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "grupo_lance",
@@ -2207,7 +1505,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.grupolance.com.br/ce/maranguape/imoveis/imoveis-rurais/imovel-rural-30ha-ladeira-grande-maranguape-ce-28255",
     "data_leilao": "2026-03-20T08:00",
-    "scraped_at": "2026-12-16T01:49"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "grupo_lance",
@@ -2233,7 +1531,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.grupolance.com.br/ce/juazeiro-do-norte/imoveis/terrenos-e-lotes/terreno-242000m2-horto-juazeiro-do-norte-ce-28264",
     "data_leilao": "2026-04-16T08:00",
-    "scraped_at": "2026-12-16T01:49"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "grupo_lance",
@@ -2259,7 +1557,33 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.grupolance.com.br/ce/pedra-branca/imoveis/casas/casa-at-1087m2-5-suites-piscina-bom-principio-pedra-branca-ce-28262",
     "data_leilao": "2026-04-16T08:00",
-    "scraped_at": "2026-12-16T01:49"
+    "scraped_at": "2026-12-16T16:24"
+  },
+  {
+    "fonte": "grupo_lance",
+    "categoria": "imoveis",
+    "icone": "🏠",
+    "marca": "Imóvel",
+    "modelo": "Terreno, 2.014m², São José, Crato/CE",
+    "ano": 0,
+    "cidade": "Crato/CE",
+    "lance_atual": 151050.0,
+    "fipe_valor": 151050.0,
+    "fipe_str": "R$ 151,050 (avaliação)",
+    "classificacao": "❌ RUIM",
+    "foto": "https://cdn.grupolance.com.br/batches/89/29270/ad5af8551ece2a2051052d27018a5177_thumb.jpg",
+    "km": "",
+    "descricao": "Terreno, 2.014m², São José, Crato/CE",
+    "estado": "NAO_INFORMADO",
+    "estado_selo": "⚪ Não informado",
+    "oportunidade": "REGULAR",
+    "uso_sugerido": "verificar presencialmente",
+    "positivos": [],
+    "negativos": [],
+    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
+    "url": "https://www.grupolance.com.br/ce/crato/imoveis/terrenos-e-lotes/terreno-2014m2-sao-jose-crato-ce-29270",
+    "data_leilao": "2026-10-13T12:00",
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "grupo_lance",
@@ -2285,7 +1609,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.grupolance.com.br/ce/aquiraz/imoveis/casas/imovel-residencial-at-1440m2-divineia-aquiraz-ce-29156",
     "data_leilao": "2026-12-25T12:00",
-    "scraped_at": "2026-12-16T01:49"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "grupo_lance",
@@ -2311,7 +1635,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.grupolance.com.br/ce/fortaleza/imoveis/imoveis-comerciais/loja-at-37m2-avenida-shopping-meireles-fortaleza-ce-29223",
     "data_leilao": "2027-01-01T12:00",
-    "scraped_at": "2026-12-16T01:49"
+    "scraped_at": "2026-12-16T16:24"
   },
   {
     "fonte": "grupo_lance",
@@ -2337,6 +1661,6 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.grupolance.com.br/ce/crato/imoveis/terrenos-e-lotes/terreno-3000m2-barro-branco-crato-ce-28091",
     "data_leilao": "2027-01-02T12:00",
-    "scraped_at": "2026-12-16T01:49"
+    "scraped_at": "2026-12-16T16:24"
   }
 ]
