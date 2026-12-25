@@ -23,7 +23,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/imoveis-comerciais/ce/fortaleza/sala-comercial-25-m2-unid-803-do-edificio-general-tiburcio-centro-fortaleza-ce-x131969",
     "data_leilao": "2026-12-29T15:00",
-    "scraped_at": "2026-12-24T12:51"
+    "scraped_at": "2026-12-25T12:42"
   },
   {
     "fonte": "mega",
@@ -49,7 +49,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/imoveis-comerciais/ce/fortaleza/sala-comercial-23-m2-unid-1212-centro-fortaleza-ce-x131999",
     "data_leilao": "2026-12-29T15:00",
-    "scraped_at": "2026-12-24T12:51"
+    "scraped_at": "2026-12-25T12:42"
   },
   {
     "fonte": "mega",
@@ -75,7 +75,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/casas/ce/itatira/casa-155-m2-mourao-itatira-ce-x132053",
     "data_leilao": "2026-12-29T15:00",
-    "scraped_at": "2026-12-24T12:51"
+    "scraped_at": "2026-12-25T12:42"
   },
   {
     "fonte": "mega",
@@ -101,7 +101,241 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/casas/ce/fortaleza/casa-87-m2-mondubim-fortaleza-ce-x131543",
     "data_leilao": "2027-01-11T10:01",
-    "scraped_at": "2026-12-24T12:51"
+    "scraped_at": "2026-12-25T12:42"
+  },
+  {
+    "fonte": "mega",
+    "categoria": "imoveis",
+    "icone": "🏠",
+    "marca": "Imóvel",
+    "modelo": "Casa, Padrão, 0 Vaga(S) de Garagem.",
+    "ano": 0,
+    "cidade": "Santa Quiteria/CE",
+    "lance_atual": 85600.0,
+    "fipe_valor": 0,
+    "fipe_str": "Sem referência",
+    "classificacao": "Sem referência",
+    "foto": "https://cdn1.megaleiloes.com.br/batches/132806/2c84ec78bcc36eed9d907a25075cbb43_320x240.jpg",
+    "km": "",
+    "descricao": "",
+    "estado": "NAO_INFORMADO",
+    "estado_selo": "⚪ Não informado",
+    "oportunidade": "INSPECIONAR",
+    "uso_sugerido": "verificar presencialmente",
+    "positivos": [],
+    "negativos": [],
+    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
+    "url": "https://www.megaleiloes.com.br/imoveis/outros/ce/santa-quiteria/casa-padrao-0-vagas-de-garagem-x132806",
+    "data_leilao": "2027-01-12T10:25",
+    "scraped_at": "2026-12-25T12:42"
+  },
+  {
+    "fonte": "mega",
+    "categoria": "imoveis",
+    "icone": "🏠",
+    "marca": "Imóvel",
+    "modelo": "Casa, Padrão, 0 Vaga(S) de Garagem.",
+    "ano": 0,
+    "cidade": "Iracema/CE",
+    "lance_atual": 73600.0,
+    "fipe_valor": 0,
+    "fipe_str": "Sem referência",
+    "classificacao": "Sem referência",
+    "foto": "https://cdn1.megaleiloes.com.br/batches/132815/7c2d2f5b7310d5c71131a6a9d01fe9b6_320x240.jpg",
+    "km": "",
+    "descricao": "",
+    "estado": "NAO_INFORMADO",
+    "estado_selo": "⚪ Não informado",
+    "oportunidade": "INSPECIONAR",
+    "uso_sugerido": "verificar presencialmente",
+    "positivos": [],
+    "negativos": [],
+    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
+    "url": "https://www.megaleiloes.com.br/imoveis/outros/ce/iracema/casa-padrao-0-vagas-de-garagem-x132815",
+    "data_leilao": "2027-01-12T10:34",
+    "scraped_at": "2026-12-25T12:42"
+  },
+  {
+    "fonte": "mega",
+    "categoria": "imoveis",
+    "icone": "🏠",
+    "marca": "Imóvel",
+    "modelo": "Apartamento, Padrão, 1 Vaga(S) de Garagem.",
+    "ano": 0,
+    "cidade": "Fortaleza/CE",
+    "lance_atual": 104000.0,
+    "fipe_valor": 0,
+    "fipe_str": "Sem referência",
+    "classificacao": "Sem referência",
+    "foto": "https://cdn1.megaleiloes.com.br/batches/132839/c33edbac6a262c7412427ef6905a2736_320x240.jpg",
+    "km": "",
+    "descricao": "",
+    "estado": "NAO_INFORMADO",
+    "estado_selo": "⚪ Não informado",
+    "oportunidade": "INSPECIONAR",
+    "uso_sugerido": "verificar presencialmente",
+    "positivos": [],
+    "negativos": [],
+    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
+    "url": "https://www.megaleiloes.com.br/imoveis/outros/ce/fortaleza/apartamento-padrao-1-vagas-de-garagem-x132839",
+    "data_leilao": "2027-01-12T10:58",
+    "scraped_at": "2026-12-25T12:42"
+  },
+  {
+    "fonte": "mega",
+    "categoria": "imoveis",
+    "icone": "🏠",
+    "marca": "Imóvel",
+    "modelo": "Casa, Padrão",
+    "ano": 0,
+    "cidade": "Juazeiro Do Norte/CE",
+    "lance_atual": 111800.0,
+    "fipe_valor": 0,
+    "fipe_str": "Sem referência",
+    "classificacao": "Sem referência",
+    "foto": "https://cdn1.megaleiloes.com.br/batches/132880/c8bf424d4bfbca2948f972def0dcb14a_320x240.jpg",
+    "km": "",
+    "descricao": "",
+    "estado": "NAO_INFORMADO",
+    "estado_selo": "⚪ Não informado",
+    "oportunidade": "INSPECIONAR",
+    "uso_sugerido": "verificar presencialmente",
+    "positivos": [],
+    "negativos": [],
+    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
+    "url": "https://www.megaleiloes.com.br/imoveis/outros/ce/juazeiro-do-norte/casa-padrao-x132880",
+    "data_leilao": "2027-01-12T11:39",
+    "scraped_at": "2026-12-25T12:42"
+  },
+  {
+    "fonte": "mega",
+    "categoria": "imoveis",
+    "icone": "🏠",
+    "marca": "Imóvel",
+    "modelo": "Casa, Padrão, 1 Vaga(S) de Garagem.",
+    "ano": 0,
+    "cidade": "Mauriti/CE",
+    "lance_atual": 158300.0,
+    "fipe_valor": 0,
+    "fipe_str": "Sem referência",
+    "classificacao": "Sem referência",
+    "foto": "https://cdn1.megaleiloes.com.br/batches/132911/8b5b291f68af538119acaac81e48f00d_320x240.jpg",
+    "km": "",
+    "descricao": "",
+    "estado": "NAO_INFORMADO",
+    "estado_selo": "⚪ Não informado",
+    "oportunidade": "INSPECIONAR",
+    "uso_sugerido": "verificar presencialmente",
+    "positivos": [],
+    "negativos": [],
+    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
+    "url": "https://www.megaleiloes.com.br/imoveis/outros/ce/mauriti/casa-padrao-1-vagas-de-garagem-x132911",
+    "data_leilao": "2027-01-12T12:08",
+    "scraped_at": "2026-12-25T12:42"
+  },
+  {
+    "fonte": "mega",
+    "categoria": "imoveis",
+    "icone": "🏠",
+    "marca": "Imóvel",
+    "modelo": "Apartamento, Padrão, 1 Vaga(S) de Garagem.",
+    "ano": 0,
+    "cidade": "Fortaleza/CE",
+    "lance_atual": 76400.0,
+    "fipe_valor": 0,
+    "fipe_str": "Sem referência",
+    "classificacao": "Sem referência",
+    "foto": "https://cdn1.megaleiloes.com.br/batches/132931/bc16af16b790f9a59446268f7bd0fca5_320x240.jpg",
+    "km": "",
+    "descricao": "",
+    "estado": "NAO_INFORMADO",
+    "estado_selo": "⚪ Não informado",
+    "oportunidade": "INSPECIONAR",
+    "uso_sugerido": "verificar presencialmente",
+    "positivos": [],
+    "negativos": [],
+    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
+    "url": "https://www.megaleiloes.com.br/imoveis/outros/ce/fortaleza/apartamento-padrao-1-vagas-de-garagem-x132931",
+    "data_leilao": "2027-01-12T12:28",
+    "scraped_at": "2026-12-25T12:42"
+  },
+  {
+    "fonte": "mega",
+    "categoria": "imoveis",
+    "icone": "🏠",
+    "marca": "Imóvel",
+    "modelo": "Casa, Padrão, 0 Vaga(S) de Garagem.",
+    "ano": 0,
+    "cidade": "Fortaleza/CE",
+    "lance_atual": 232800.0,
+    "fipe_valor": 0,
+    "fipe_str": "Sem referência",
+    "classificacao": "Sem referência",
+    "foto": "https://cdn1.megaleiloes.com.br/batches/132935/b9702774940e52dc3cdae1c56d1c65de_320x240.jpg",
+    "km": "",
+    "descricao": "",
+    "estado": "NAO_INFORMADO",
+    "estado_selo": "⚪ Não informado",
+    "oportunidade": "INSPECIONAR",
+    "uso_sugerido": "verificar presencialmente",
+    "positivos": [],
+    "negativos": [],
+    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
+    "url": "https://www.megaleiloes.com.br/imoveis/outros/ce/fortaleza/casa-padrao-0-vagas-de-garagem-x132935",
+    "data_leilao": "2027-01-12T12:32",
+    "scraped_at": "2026-12-25T12:42"
+  },
+  {
+    "fonte": "mega",
+    "categoria": "imoveis",
+    "icone": "🏠",
+    "marca": "Imóvel",
+    "modelo": "Casa, Padrão, 5 Vaga(S) de Garagem.",
+    "ano": 0,
+    "cidade": "Pacajus/CE",
+    "lance_atual": 203400.0,
+    "fipe_valor": 0,
+    "fipe_str": "Sem referência",
+    "classificacao": "Sem referência",
+    "foto": "https://cdn1.megaleiloes.com.br/batches/132952/5a5b67c80c9a4864f5a8e1629135e0fb_320x240.jpg",
+    "km": "",
+    "descricao": "",
+    "estado": "NAO_INFORMADO",
+    "estado_selo": "⚪ Não informado",
+    "oportunidade": "INSPECIONAR",
+    "uso_sugerido": "verificar presencialmente",
+    "positivos": [],
+    "negativos": [],
+    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
+    "url": "https://www.megaleiloes.com.br/imoveis/outros/ce/pacajus/casa-padrao-5-vagas-de-garagem-x132952",
+    "data_leilao": "2027-01-12T12:49",
+    "scraped_at": "2026-12-25T12:42"
+  },
+  {
+    "fonte": "mega",
+    "categoria": "imoveis",
+    "icone": "🏠",
+    "marca": "Imóvel",
+    "modelo": "Apartamento, Padrão, 0 Vaga(S) de Garagem.",
+    "ano": 0,
+    "cidade": "Horizonte/CE",
+    "lance_atual": 82000.0,
+    "fipe_valor": 0,
+    "fipe_str": "Sem referência",
+    "classificacao": "Sem referência",
+    "foto": "https://cdn1.megaleiloes.com.br/batches/132964/d7d2d82dbc297bdd06fb4648a29194a7_320x240.jpg",
+    "km": "",
+    "descricao": "",
+    "estado": "NAO_INFORMADO",
+    "estado_selo": "⚪ Não informado",
+    "oportunidade": "INSPECIONAR",
+    "uso_sugerido": "verificar presencialmente",
+    "positivos": [],
+    "negativos": [],
+    "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
+    "url": "https://www.megaleiloes.com.br/imoveis/outros/ce/horizonte/apartamento-padrao-0-vagas-de-garagem-x132964",
+    "data_leilao": "2027-01-12T13:01",
+    "scraped_at": "2026-12-25T12:42"
   },
   {
     "fonte": "mega",
@@ -127,7 +361,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/imoveis-comerciais/ce/guaraciaba-do-norte/imovel-comercial-e-residencial-233-m2-area-construida-bela-vista-guaraciaba-do-norte-ce-x132416",
     "data_leilao": "2027-01-13T10:01",
-    "scraped_at": "2026-12-24T12:51"
+    "scraped_at": "2026-12-25T12:42"
   },
   {
     "fonte": "mega",
@@ -153,7 +387,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.megaleiloes.com.br/imoveis/imoveis-rurais/ce/uruburetama/area-24-ha-fazenda-tamboata-uruburetama-ce-j132725",
     "data_leilao": "2027-02-22T15:30",
-    "scraped_at": "2026-12-24T12:51"
+    "scraped_at": "2026-12-25T12:42"
   },
   {
     "fonte": "montenegro",
@@ -179,7 +413,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2751/lotes/105781",
     "data_leilao": "2027-01-08T10:00",
-    "scraped_at": "2026-12-24T12:51"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "montenegro",
@@ -205,7 +439,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2755/lotes/105789",
     "data_leilao": "2027-01-08T10:00",
-    "scraped_at": "2026-12-24T12:52"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "montenegro",
@@ -231,7 +465,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2755/lotes/105790",
     "data_leilao": "2027-01-08T10:00",
-    "scraped_at": "2026-12-24T12:52"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "montenegro",
@@ -257,7 +491,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2755/lotes/105791",
     "data_leilao": "2027-01-08T10:00",
-    "scraped_at": "2026-12-24T12:52"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "montenegro",
@@ -283,7 +517,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2755/lotes/105792",
     "data_leilao": "2027-01-08T10:00",
-    "scraped_at": "2026-12-24T12:52"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "montenegro",
@@ -309,7 +543,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2755/lotes/105793",
     "data_leilao": "2027-01-08T10:00",
-    "scraped_at": "2026-12-24T12:52"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "montenegro",
@@ -335,7 +569,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2755/lotes/105794",
     "data_leilao": "2027-01-08T10:00",
-    "scraped_at": "2026-12-24T12:52"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "montenegro",
@@ -361,7 +595,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2707/lotes/104106",
     "data_leilao": "2027-01-19T10:00",
-    "scraped_at": "2026-12-24T12:52"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "montenegro",
@@ -387,7 +621,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2707/lotes/104387",
     "data_leilao": "2027-01-19T10:00",
-    "scraped_at": "2026-12-24T12:52"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "montenegro",
@@ -413,7 +647,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2707/lotes/104659",
     "data_leilao": "2027-01-19T10:00",
-    "scraped_at": "2026-12-24T12:52"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "montenegro",
@@ -439,7 +673,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2722/lotes/104404",
     "data_leilao": "2027-01-19T10:00",
-    "scraped_at": "2026-12-24T12:52"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "montenegro",
@@ -465,7 +699,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2732/lotes/104596",
     "data_leilao": "2027-02-16T10:00",
-    "scraped_at": "2026-12-24T12:52"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "montenegro",
@@ -491,7 +725,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2732/lotes/105771",
     "data_leilao": "2027-02-16T10:00",
-    "scraped_at": "2026-12-24T12:52"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "montenegro",
@@ -517,7 +751,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://montenegroleiloes.com.br/leiloes/2732/lotes/105774",
     "data_leilao": "2027-02-16T10:00",
-    "scraped_at": "2026-12-24T12:52"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "francisco_freitas",
@@ -543,7 +777,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103827/lote/232245",
     "data_leilao": "2027-01-04T16:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "francisco_freitas",
@@ -569,7 +803,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103883/lote/232346",
     "data_leilao": "2027-01-04T16:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "francisco_freitas",
@@ -595,7 +829,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104029/lote/234535",
     "data_leilao": "2027-01-06T16:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "francisco_freitas",
@@ -621,7 +855,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104086/lote/235212",
     "data_leilao": "2027-01-07T16:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "francisco_freitas",
@@ -647,7 +881,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104142/lote/235418",
     "data_leilao": "2027-01-08T16:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "francisco_freitas",
@@ -673,7 +907,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104143/lote/235419",
     "data_leilao": "2027-01-08T16:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "francisco_freitas",
@@ -699,7 +933,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104235/lote/235571",
     "data_leilao": "2027-01-08T16:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "francisco_freitas",
@@ -725,7 +959,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104236/lote/235573",
     "data_leilao": "2027-01-08T16:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "francisco_freitas",
@@ -751,7 +985,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104241/lote/235583",
     "data_leilao": "2027-01-08T16:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "francisco_freitas",
@@ -777,7 +1011,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104348/lote/235769",
     "data_leilao": "2027-01-08T16:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "francisco_freitas",
@@ -803,7 +1037,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104446/lote/235942",
     "data_leilao": "2027-01-08T16:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:43"
   },
   {
     "fonte": "francisco_freitas",
@@ -829,7 +1063,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104447/lote/235944",
     "data_leilao": "2027-01-08T16:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -855,7 +1089,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104448/lote/235945",
     "data_leilao": "2027-01-08T16:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -881,7 +1115,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/102302/lote/227752",
     "data_leilao": "2027-01-20T16:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -907,7 +1141,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103022/lote/229343",
     "data_leilao": "2027-01-29T10:00",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -933,7 +1167,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104187/lote/235501",
     "data_leilao": "2027-02-02T09:03",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -959,7 +1193,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104187/lote/235502",
     "data_leilao": "2027-02-02T09:03",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -985,7 +1219,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104187/lote/235503",
     "data_leilao": "2027-02-02T09:03",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1011,7 +1245,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104187/lote/235504",
     "data_leilao": "2027-02-02T09:03",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1037,7 +1271,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103190/lote/230064",
     "data_leilao": "2027-02-05T16:00",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1063,7 +1297,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104044/lote/234559",
     "data_leilao": "2027-02-11T15:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1089,7 +1323,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104242/lote/235589",
     "data_leilao": "2027-02-11T15:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1115,7 +1349,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104245/lote/236259",
     "data_leilao": "2027-02-11T15:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1141,7 +1375,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104245/lote/235594",
     "data_leilao": "2027-02-11T15:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1167,7 +1401,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104366/lote/235819",
     "data_leilao": "2027-02-11T15:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1193,7 +1427,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103904/lote/235619",
     "data_leilao": "2027-02-11T16:00",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1219,7 +1453,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103904/lote/234118",
     "data_leilao": "2027-02-11T16:00",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1245,7 +1479,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103904/lote/235875",
     "data_leilao": "2027-02-11T16:00",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1271,7 +1505,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/103904/lote/234110",
     "data_leilao": "2027-02-11T16:00",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1297,7 +1531,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104258/lote/235626",
     "data_leilao": "2027-02-15T15:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1323,7 +1557,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104294/lote/235687",
     "data_leilao": "2027-02-15T15:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1349,7 +1583,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104511/lote/236270",
     "data_leilao": "2027-02-17T15:30",
-    "scraped_at": "2026-12-24T12:59"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1375,7 +1609,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104233/lote/235765",
     "data_leilao": "2027-03-10T15:30",
-    "scraped_at": "2026-12-24T13:00"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "francisco_freitas",
@@ -1401,7 +1635,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.franciscofreitasleiloes.com.br/leilao/index/leilao_id/104233/lote/235570",
     "data_leilao": "2027-03-10T15:30",
-    "scraped_at": "2026-12-24T13:00"
+    "scraped_at": "2026-12-25T12:44"
   },
   {
     "fonte": "grupo_lance",
@@ -1427,7 +1661,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.grupolance.com.br/ce/maranguape/imoveis/imoveis-rurais/imovel-rural-30ha-ladeira-grande-maranguape-ce-28255",
     "data_leilao": "2026-03-20T08:00",
-    "scraped_at": "2026-12-24T13:00"
+    "scraped_at": "2026-12-25T12:45"
   },
   {
     "fonte": "grupo_lance",
@@ -1453,7 +1687,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.grupolance.com.br/ce/juazeiro-do-norte/imoveis/terrenos-e-lotes/terreno-242000m2-horto-juazeiro-do-norte-ce-28264",
     "data_leilao": "2026-04-16T08:00",
-    "scraped_at": "2026-12-24T13:00"
+    "scraped_at": "2026-12-25T12:45"
   },
   {
     "fonte": "grupo_lance",
@@ -1479,7 +1713,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.grupolance.com.br/ce/pedra-branca/imoveis/casas/casa-at-1087m2-5-suites-piscina-bom-principio-pedra-branca-ce-28262",
     "data_leilao": "2026-04-16T08:00",
-    "scraped_at": "2026-12-24T13:00"
+    "scraped_at": "2026-12-25T12:45"
   },
   {
     "fonte": "grupo_lance",
@@ -1505,7 +1739,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.grupolance.com.br/ce/crato/imoveis/terrenos-e-lotes/terreno-2014m2-sao-jose-crato-ce-29270",
     "data_leilao": "2026-10-13T12:00",
-    "scraped_at": "2026-12-24T13:00"
+    "scraped_at": "2026-12-25T12:45"
   },
   {
     "fonte": "grupo_lance",
@@ -1531,7 +1765,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.grupolance.com.br/ce/aquiraz/imoveis/casas/imovel-residencial-at-1440m2-divineia-aquiraz-ce-29156",
     "data_leilao": "2026-12-25T12:00",
-    "scraped_at": "2026-12-24T13:00"
+    "scraped_at": "2026-12-25T12:45"
   },
   {
     "fonte": "grupo_lance",
@@ -1557,7 +1791,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.grupolance.com.br/ce/fortaleza/imoveis/imoveis-comerciais/loja-at-37m2-avenida-shopping-meireles-fortaleza-ce-29223",
     "data_leilao": "2027-01-01T12:00",
-    "scraped_at": "2026-12-24T13:00"
+    "scraped_at": "2026-12-25T12:45"
   },
   {
     "fonte": "grupo_lance",
@@ -1583,7 +1817,7 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.grupolance.com.br/ce/crato/imoveis/terrenos-e-lotes/terreno-3000m2-barro-branco-crato-ce-28091",
     "data_leilao": "2027-01-02T12:00",
-    "scraped_at": "2026-12-24T13:00"
+    "scraped_at": "2026-12-25T12:45"
   },
   {
     "fonte": "grupo_lance",
@@ -1609,6 +1843,6 @@
     "avaliacao_plataforma": "Sem dados. Recomendamos inspeção antes do leilão.",
     "url": "https://www.grupolance.com.br/ce/crato/imoveis/terrenos-e-lotes/terreno-at-41128m2-belmonte-crato-ce-29290",
     "data_leilao": "2027-01-15T12:00",
-    "scraped_at": "2026-12-24T13:00"
+    "scraped_at": "2026-12-25T12:45"
   }
 ]
